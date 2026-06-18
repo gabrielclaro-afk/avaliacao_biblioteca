@@ -13,7 +13,7 @@ $sql = 'SELECT codigo, titulo, autor, ano_publicacao, quantidade_disponivel
 $stmt = $pdo->query($sql);
 ?>
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br" data-bs-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@ $stmt = $pdo->query($sql);
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
         crossorigin="anonymous">
 </head>
-<body class="bg-light">
+<body class="bg-black">
     <div class="container py-5">
         <div class="text-center mb-4">
             <h1 class="display-5 fw-bold">Biblioteca Claro</h1>
